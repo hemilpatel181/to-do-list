@@ -1,0 +1,137 @@
+* {
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #1a1f2c, #0d1117);
+    font-family: "Segoe UI", sans-serif;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+
+.title {
+    font-size: 2rem;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    padding: 12px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+
+.task-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.task-box input,
+.task-box select {
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff !important;
+    padding: 10px 14px;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.task-box input:focus,
+.task-box select:focus {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.02);
+}
+
+.task-box input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.task-box select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath fill='%23fff' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 12px;
+    padding-right: 36px;
+    cursor: pointer;
+}
+
+
+.btn-primary {
+    background: rgba(59, 130, 246, 0.8);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+    transition: transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+
+.stats-table {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.stats-table th {
+    background: rgba(255, 255, 255, 0.2);
+    font-weight: bold;
+}
+
+.stats-table td {
+    background: transparent;
+}
+
+.task-row {
+    transition: background 0.3s ease;
+}
+
+.task-row:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+
+.btn-danger {
+    background: rgba(239, 68, 68, 0.8);
+    border: none;
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+}
+
+.btn-danger:hover {
+    transform: scale(1.05);
+}
+
+.btn-warning {
+    background: rgba(250, 204, 21, 0.85);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+}
+
+.btn-warning:hover {
+    transform: scale(1.05);
+}
